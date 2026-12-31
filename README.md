@@ -7,7 +7,7 @@ reply is checked before anyone sees it. Everything runs on Microsoft Azure.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph Train["GitHub Actions: Train and register"]
     T[Tests] --> P1
     subgraph Pipeline["Azure ML pipeline"]
