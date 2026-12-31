@@ -90,8 +90,8 @@ same names, purge those two first.
 
 - All tickets are synthetic and made by `triage/data.py`. A sample is in `data/synthetic_tickets.json`. Names and contact details are invented.
 - Libraries: scikit-learn, openai, azure-ai-ml, azure-identity, pytest. No workshop code was used.
-- AI assistance: I used Claude Code, an AI coding assistant. It wrote most of the code, tests and configuration, ran the setup and checks, and drafted the documents.
-- My contributions: I chose the use case and the cloud platform, set up the Azure and GitHub accounts, decided to build and deploy, approved model version 1 after seeing its scores, and recorded the demonstration.
+- AI assistance: I used Claude Code, an AI coding assistant. It wrote most of the code, tests and configuration, ran the setup and checks, drafted the documents, and recorded the screens and drafted the script for the demo video.
+- My contributions: I chose the use case and the cloud platform, set up the Azure and GitHub accounts, decided to build and deploy, approved model version 1 after seeing its scores, and narrated the demonstration.
 
 ## Evidence
 
