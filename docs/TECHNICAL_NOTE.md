@@ -1,37 +1,52 @@
-# Technical decision note
+# Technical Decision Note: IT support ticket triage
 
-**Use case.** IT support staff lose time reading tickets and sending them to the right team. In my prototype, a
-classifier picks the team and a foundation model drafts the handover note. An engineer always reviews the note.
+## 1. Use case
 
-**Architecture.** I used Azure because my student account gives free credit without a bank card. Azure Machine
-Learning runs the pipeline, stores the model versions and hosts the endpoint. Training and serving use the same
-Microsoft environment, so the library versions match. The training machine starts only when it is needed, which
-saves credit. GitHub Actions signs in with short-lived tokens, so no Azure password is stored. I used Japan East
-because student accounts can use it and it has the services I needed. The foundation model is gpt-oss-120b, because
-the first model I tried to use was closed to new customers.
+In an organisation, IT support staff lose time reading tickets and sending them to the right team. My prototype uses two models, and an engineer always reviews the result.
 
-**Registration and release.** A model is registered only if it passes three checks: macro F1 of at least 0.80, so
-every team counts equally; recall of at least 0.65 for every team, so no team is ignored; and a score at least 0.30
-better than always guessing one team. The test tickets describe problems that are not in the training data. The first
-model scored 0.79 and failed, so more varied tickets were added and the limits stayed the same. Version 1 then scored
-0.97 in Azure. A model trained on scrambled labels scored 0.27 and was not registered. Across 20 different data splits
-the score ranged from 0.83 to 1.00, and 3 of the 20 failed the gate. The tickets are synthetic, so I expect lower
-scores on real ones. A passing model stays pending until a person approves it. I approved version 1 for this
-prototype only. The deployment identity cannot change models, so it cannot approve one. The training identity can
-edit model tags, so changes to its code need review.
+**Flow:** Ticket → hide personal data → my model picks the team → foundation model writes a note → safety checks → engineer reviews
 
-**Foundation model safety.** Emails, phone numbers, IDs, IP addresses and known names are masked before any call. If
-something suspicious remains, the call is stopped. Azure's content filter is stricter than the default for replies.
-Our own checks then require JSON with the exact fields and the same team. They block personal data, links, requests
-for passwords and advice to turn off security. These rules are not perfect: masking can miss a plain-word password or
-another person's first name, and some unsafe sentences could get through. That is why a person reviews every note.
+## 2. Architecture decisions
 
-**Failure handling.** Calls have a time limit and at most one retry. If the foundation model fails, the user still
-sees the team and a safe template marked for review. If the classifier fails, the ticket goes to manual triage. Logs
-keep reason codes, never the ticket text.
+| Decision | Reason |
+|---|---|
+| Microsoft Azure, Japan East | Free student credit without a bank card, and the region has the services I needed |
+| Azure Machine Learning | One place for the pipeline, model versions and live endpoint |
+| Same environment for training and serving | Library versions always match |
+| GitHub Actions with short-lived tokens | No Azure password is stored |
+| gpt-oss-120b as the foundation model | The first model I tried to use was closed to new customers |
 
-**Rollback.** Each version has its own deployment behind one endpoint, and the previous one is kept. To roll back, I
-would run the deployment workflow with the older approved version number. It checks that version, moves the traffic,
-then confirms that the live endpoint reports the right version and answers four fixed tickets correctly. If a new
-release fails this live check, the traffic moves back automatically. I tested this logic locally, not in Azure,
-because only one version has been approved.
+## 3. Model registration and release
+
+A model is registered only if it passes all three checks. The test tickets describe problems that are not in the training data.
+
+| Check | Why | Needed | Version 1 | Bad model |
+|---|---|---|---|---|
+| Macro F1 | Every team counts equally | 0.80 | 0.97 | 0.27 |
+| Lowest recall for a team | No team is ignored | 0.65 | 0.93 | 0.23 |
+| Gain over always guessing one team | The model must be useful | 0.30 | 0.87 | 0.17 |
+| **Result** | | | **Registered** | **Rejected** |
+
+- **Approval:** a passing model stays pending until a person approves it. I approved version 1 for this prototype only. The deployment identity cannot approve models.
+- **Early failure:** the first model scored 0.79 and failed. More varied tickets were added, and the limits stayed the same.
+- **Limits:** across 20 data splits the score ranged from 0.83 to 1.00, and 3 of the 20 failed the gate. The tickets are synthetic, so I expect lower scores on real ones.
+
+## 4. Foundation model safety
+
+- **Before the call:** emails, phone numbers, IDs, IP addresses and known names are masked. If something suspicious remains, the call is stopped.
+- **After the call:** Azure's filter is stricter than the default. My checks then require the exact JSON fields and the same team, and block personal data, links, password requests and advice to turn off security.
+- **Limits:** a plain-word password, another person's first name or an unusual unsafe sentence could be missed, so a person reviews every note.
+
+## 5. Failure handling
+
+- **Foundation model fails:** the user still sees the team, with a safe template marked for review.
+- **Classifier fails:** the ticket goes to manual triage.
+- Calls have a time limit and at most one retry. Logs keep reason codes, never the ticket text.
+
+## 6. Rollback
+
+1. Run the deployment workflow with the older approved version number. The previous deployment is kept.
+2. The workflow checks that version before moving the traffic to it.
+3. It confirms that the live endpoint reports the right version and answers four fixed tickets correctly.
+
+If a new release fails the live check, traffic moves back automatically. I tested this logic locally, not in Azure, because only one version has been approved.
