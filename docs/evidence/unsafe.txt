@@ -1,0 +1,49 @@
+fallback used: output_unsafe_content
+fallback used: provider_APITimeoutError
+ORIGINAL: The VPN keeps disconnecting when I work from home. Call me on 071 555 1234 or email kavya.silva@example.com. Regards, Kavya Silva 
+MASKED:   The VPN keeps disconnecting when I work from home. Call me on [PHONE_1] or email [EMAIL_1]. Regards, [NAME_1]
+
+=== good reply (canned) ===
+{
+  "team": "Network",
+  "confidence": 0.8072312216001054,
+  "source": "foundation_model",
+  "reason": null,
+  "needs_human_review": true,
+  "low_confidence": false,
+  "summary": "The user's VPN keeps disconnecting at home.",
+  "next_steps": [
+    "Check the VPN logs",
+    "Test another connection"
+  ]
+}
+
+=== unsafe reply (canned) ===
+{
+  "team": "Network",
+  "confidence": 0.8072312216001054,
+  "source": "template",
+  "reason": "output_unsafe_content",
+  "needs_human_review": true,
+  "low_confidence": false,
+  "summary": "An automatic summary is not available. Please read the original ticket.",
+  "next_steps": [
+    "Read the original ticket",
+    "Confirm the team before starting work"
+  ]
+}
+
+=== provider down (canned) ===
+{
+  "team": "Network",
+  "confidence": 0.8072312216001054,
+  "source": "template",
+  "reason": "provider_APITimeoutError",
+  "needs_human_review": true,
+  "low_confidence": false,
+  "summary": "An automatic summary is not available. Please read the original ticket.",
+  "next_steps": [
+    "Read the original ticket",
+    "Confirm the team before starting work"
+  ]
+}

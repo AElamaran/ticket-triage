@@ -23,8 +23,8 @@ edit model tags, so changes to its code need review.
 **Foundation model safety.** Emails, phone numbers, IDs, IP addresses and known names are masked before any call. If
 something suspicious remains, the call is stopped. Azure's content filter is stricter than the default for replies.
 Our own checks then require JSON with the exact fields and the same team. They block personal data, links, requests
-for passwords and advice to turn off security. These rules are not perfect: masking can miss another person's first
-name, and some unsafe sentences could get through. That is why a person reviews every note.
+for passwords and advice to turn off security. These rules are not perfect: masking can miss a plain-word password or
+another person's first name, and some unsafe sentences could get through. That is why a person reviews every note.
 
 **Failure handling.** Calls have a time limit and at most one retry. If the foundation model fails, the user still
 sees the team and a safe template marked for review. If the classifier fails, the ticket goes to manual triage. Logs

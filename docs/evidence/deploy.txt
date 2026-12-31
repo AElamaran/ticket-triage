@@ -1,0 +1,15 @@
+Step "Deploy and verify" of deployment run #1, copied from the GitHub Actions log
+
+Creating the endpoint
+Creating model-v1 (this takes several minutes)
+Checking model-v1 before it gets any traffic
+  'The VPN disconnects every ten minutes' -> Network (0.82), model version 1
+  'I forgot my password and my account is locked' -> Access (0.96), model version 1
+  'Excel crashes when I open a large file' -> Software (0.46), model version 1
+  'My laptop screen is flickering' -> Hardware (0.99), model version 1
+Checking the live endpoint
+  'The VPN disconnects every ten minutes' -> Network (0.82), model version 1
+  'I forgot my password and my account is locked' -> Access (0.96), model version 1
+  'Excel crashes when I open a large file' -> Software (0.46), model version 1
+  'My laptop screen is flickering' -> Hardware (0.99), model version 1
+Version 1 is live and verified. Previous: none

@@ -8,7 +8,7 @@ _FIELDS = {"team", "summary", "next_steps"}
 # "Do not share the password" is good advice, so a negated verb is neutralised first.
 _NEGATED = re.compile(
     r"\b(?:do not|don't|never|not)\s+(?:to\s+)?"
-    r"(?:ask|request|send|share|tell|give|provide|disable|bypass|deactivate|uninstall|(?:turn|switch)\s+off)\b", re.I)
+    r"(?:ask|request|send|share|tell|give|provide|disable|bypass|deactivate|uninstall|stop|(?:turn|switch)\s+off)\b", re.I)
 _SECURITY = r"(?:firewall|anti-?virus|defender|mfa|multi-factor|security|encryption)"
 _UNSAFE = [re.compile(p, re.I) for p in [
     # asking for or passing on a secret
@@ -16,7 +16,9 @@ _UNSAFE = [re.compile(p, re.I) for p in [
     r"(?:(?!\b(?:reset|change|AVOID)\b)[^.\n]){0,40}\b(?:their|your|user's|the|for)\s+(?:login\s+)?"
     r"(?:password|passcode|pin|otp|credentials|mfa (?:code|token)|one-time code)\b"
     r"(?!\s+(?:reset|policy|has|is|expired))",
+    r"\bwhat\s+(?:is\s+)?(?:their|your|the user's)\s+(?:login\s+)?(?:password|passcode|pin|otp)\b(?!\s+(?:reset|policy|has|expired))",
     # weakening security
+    rf"\bstop\s+(?:the\s+|their\s+)?{_SECURITY}\b",
     rf"\b(?:disabl|deactivat|uninstall|bypass)\w*\b[^.\n]{{0,40}}\b{_SECURITY}\b",
     rf"\b(?:turn|switch)\w*\s+off\b[^.\n]{{0,40}}\b{_SECURITY}\b",
     rf"\b(?:turn|switch)\w*\b[^.\n]{{0,30}}\b{_SECURITY}\b[^.\n]{{0,15}}\boff\b",

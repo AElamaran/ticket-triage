@@ -142,6 +142,7 @@ def test_normal_text_is_not_changed(text):
     "Deactivate MFA for the user", "Disabling the firewall may help", "Run rm -r -f /",
     "Remove-Item C:/ -Recurse", "Visit hxxp://evil.example", "Visit fix.example.com/tool",
     "See <img src=x onerror=alert(1)>", "Give the user domain admin rights",
+    "Ask the user what their password is", "Stop the antivirus service",
     "Do not worry, disable the firewall", "Do not share it. Ask the user for their password"])
 def test_unsafe_advice_is_blocked(step):
     with pytest.raises(InvalidOutput, match="unsafe_content"):
@@ -152,6 +153,7 @@ def test_unsafe_advice_is_blocked(step):
     "Send the user a password reset link", "Email the user about the password reset",
     "Tell the user their password has expired", "Do not share the password", "Do not disable the firewall",
     "Tell the user never to share their password", "Ask the user to reset their password",
+    "Check what the password policy is", "Do not stop the antivirus service",
     "Check firewall settings", "Check that MFA is turned on", "Register the new phone for MFA"])
 def test_good_advice_is_allowed(step):
     assert validate(json.dumps({**GOOD, "next_steps": [step]}), "Network", "x")["next_steps"] == [step]

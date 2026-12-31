@@ -23,8 +23,12 @@ flowchart TB
   end
   H --> D
   W --> E[Azure ML online endpoint]
-  U[Ticket] --> M[Mask personal data] -- Entra token --> E
-  E --> F[gpt-oss-120b on Azure + strict content filter] --> V{Check reply}
+  U[Ticket] --> M[Mask personal data] --> A[Application]
+  A -- "1. Entra token, masked text" --> E
+  E -- team --> A
+  A -- "2. Team, masked text" --> F[gpt-oss-120b on Azure + strict content filter] --> V{Check reply}
+  M -- masking fails --> Y[Manual triage]
+  A -- classifier down --> Y
   V -- safe --> N[Handover note]
   V -- unsafe or service down --> K[Safe template + human review]
 ```
