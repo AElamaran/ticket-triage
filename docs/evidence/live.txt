@@ -1,0 +1,18 @@
+Text sent to the models: The VPN keeps disconnecting when I work from home. Call me on [PHONE_1] or email [EMAIL_1]. Regards, [NAME_1]
+Classifier model version: 1
+{
+  "team": "Network",
+  "confidence": 0.8072312216001055,
+  "source": "foundation_model",
+  "reason": null,
+  "needs_human_review": true,
+  "low_confidence": false,
+  "summary": "User reports that the VPN disconnects frequently while working from home.",
+  "next_steps": [
+    "Review VPN client logs for disconnect events",
+    "Verify the user's home network connectivity",
+    "Check the VPN server status and recent changes",
+    "Contact the user at the provided phone number or email for additional details",
+    "Implement any necessary configuration adjustments and confirm stability"
+  ]
+}

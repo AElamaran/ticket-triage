@@ -1,0 +1,76 @@
+{
+  "filters": [
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Hate",
+      "severityThreshold": "Medium",
+      "source": "Prompt"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Sexual",
+      "severityThreshold": "Medium",
+      "source": "Prompt"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Violence",
+      "severityThreshold": "Medium",
+      "source": "Prompt"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Selfharm",
+      "severityThreshold": "Medium",
+      "source": "Prompt"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Hate",
+      "severityThreshold": "Low",
+      "source": "Completion"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Sexual",
+      "severityThreshold": "Low",
+      "source": "Completion"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Violence",
+      "severityThreshold": "Low",
+      "source": "Completion"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Selfharm",
+      "severityThreshold": "Low",
+      "source": "Completion"
+    },
+    {
+      "action": "NONE",
+      "blocking": true,
+      "enabled": true,
+      "name": "Jailbreak",
+      "source": "Prompt"
+    }
+  ],
+  "mode": "Blocking"
+}

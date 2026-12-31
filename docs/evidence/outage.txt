@@ -1,0 +1,16 @@
+fallback used: provider_simulated_outage
+Text sent to the models: The VPN keeps disconnecting when I work from home. Call me on [PHONE_1] or email [EMAIL_1]. Regards, [NAME_1]
+Classifier model version: 1
+{
+  "team": "Network",
+  "confidence": 0.8072312216001055,
+  "source": "template",
+  "reason": "provider_simulated_outage",
+  "needs_human_review": true,
+  "low_confidence": false,
+  "summary": "An automatic summary is not available. Please read the original ticket.",
+  "next_steps": [
+    "Read the original ticket",
+    "Confirm the team before starting work"
+  ]
+}

@@ -1,16 +1,16 @@
-# Evidence checklist
+# Evidence
 
-Hide subscription IDs and emails before you add a screenshot.
+All runs used the code in this repository on 31 December 2026. Text files are the real output of each command.
 
-| Criterion | What to capture | Link |
-|---|---|---|
-| Cloud pipeline | Azure ML pipeline run with every step green | TODO |
-| Gate | Local `--bad` run, and the rejected cloud run | TODO |
-| Registry and approval | Model versions with their `approval` tags | TODO |
-| CI/CD | Both GitHub Actions runs | TODO |
-| Authenticated inference | Call with a token works, `--no-login` gets 401 | TODO |
-| Rollback | Deploy workflow with its version input, and the rollback tests | TODO |
-| Foundation model | Real reply with `"source": "foundation_model"` | TODO |
-| Validation, PII, guardrails | Test output, a masked ticket, and the content filter in Azure | TODO |
-| Failure handling | `--simulate-outage` result | TODO |
-| Demo video | Five minutes or less | TODO |
+| Criterion | Evidence |
+|---|---|
+| Cloud pipeline | [Training run #1](https://github.com/AElamaran/ticket-triage/actions/runs/52947117312), four Azure ML steps completed: [gate.txt](gate.txt) |
+| Gate and failure test | Local test: [bad.txt](bad.txt). Cloud: [training run #2](https://github.com/AElamaran/ticket-triage/actions/runs/52949540911) is red on purpose, because the gate rejected a bad model: [gate.txt](gate.txt) |
+| Registry, versions, approval | Version 1 approved, no version from the rejected run: [registry.txt](registry.txt) |
+| Separate CI/CD deployment | [Deployment run #1](https://github.com/AElamaran/ticket-triage/actions/runs/52949613886) |
+| Authenticated inference | With sign-in, model version 1 answers: [live.txt](live.txt). Without sign-in, HTTP 401: [nologin.txt](nologin.txt) |
+| Rollback | Explained in the [technical note](../TECHNICAL_NOTE.md); tested in `tests/test_cloud.py` |
+| Foundation model | Real note from gpt-oss-120b on Azure: [live.txt](live.txt) |
+| Validation, PII, guardrails | Masked ticket: [live.txt](live.txt). Azure filter: [content_filter.txt](content_filter.txt). 120 tests: [tests.txt](tests.txt) |
+| Failure handling | [outage.txt](outage.txt) |
+| Demo video | TODO: add the link |

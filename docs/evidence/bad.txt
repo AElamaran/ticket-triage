@@ -1,0 +1,16 @@
+{
+  "test_tickets": 160,
+  "accuracy": 0.275,
+  "macro_f1": 0.2731444306613372,
+  "baseline_macro_f1": 0.1,
+  "class_recall": {
+    "Access": 0.25,
+    "Hardware": 0.275,
+    "Network": 0.35,
+    "Software": 0.225
+  }
+}
+GATE FAILED: model not saved
+ - macro_f1 is 0.27, needs at least 0.80
+ - recall for Software is 0.23, needs at least 0.65
+ - gain over baseline is 0.17, needs at least 0.30
