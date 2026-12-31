@@ -1,0 +1,5 @@
+{
+  "min_macro_f1": 0.80,
+  "min_class_recall": 0.65,
+  "min_gain_over_baseline": 0.30
+}

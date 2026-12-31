@@ -1,0 +1,44 @@
+name: Train and register
+on:
+  push:
+    branches: [main]
+    paths: [triage/**, cloud/**, config/**, tests/**, requirements*.txt, .github/workflows/train.yml]
+  workflow_dispatch:
+    inputs:
+      bad_model:
+        description: Train a bad model on purpose, to show the gate rejecting it
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: ticket-triage-train
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements*.txt}
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+  train:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+      id-token: write # short-lived Azure sign-in, so no password is stored in GitHub
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements*.txt}
+      - run: pip install -r requirements-cloud.txt
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_TRAIN_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Run the Azure ML pipeline
+        env:
+          BAD_MODEL: ${{ inputs.bad_model && '--bad-model' || '' }}
+        run: python -u -m cloud.run_pipeline --commit "$GITHUB_SHA" $BAD_MODEL

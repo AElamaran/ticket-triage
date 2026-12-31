@@ -1,0 +1,8 @@
+.venv/
+.git/
+.github/
+artifacts/
+tests/
+docs/
+infra/
+**/__pycache__/

@@ -1,0 +1,482 @@
+[
+ {
+  "issue_id": "Software-4",
+  "requester": "Kavya Perera",
+  "text": "Teams crashes at startup after the update. It is blocking my work. My staff ID is EMP-76307. Regards, Kavya Perera",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-4",
+  "requester": "Farah Perera",
+  "text": "VPN shows a connection timeout when working from home. It is blocking my work. My staff ID is EMP-54597. Regards, Farah Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Hardware-15",
+  "requester": "Dilani Silva",
+  "text": "The USB port on my laptop is damaged. Call me on 076 555 8956. Regards, Dilani Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Hardware-3",
+  "requester": "Nimal Silva",
+  "text": "The keyboard has several keys that do not work. Email me at nimal.silva@example.com. Regards, Nimal Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Network-9",
+  "requester": "Kavya Fernando",
+  "text": "DNS errors appear when opening any internal website. It is blocking my work. My staff ID is EMP-93320. Regards, Kavya Fernando",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Network-6",
+  "requester": "Suresh Rahman",
+  "text": "The wifi signal keeps dropping in the meeting room. Other colleagues have the same problem. Email me at suresh.rahman@example.com. Regards, Suresh Rahman",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Network-18",
+  "requester": "Farah Rahman",
+  "text": "The network cable port in the lab has no connection. My staff ID is EMP-99353. Regards, Farah Rahman",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Software-19",
+  "requester": "Kavya Kumar",
+  "text": "The calendar in Outlook does not show new meetings. It started this morning. My staff ID is EMP-62386. Regards, Kavya Kumar",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-19",
+  "requester": "Suresh Perera",
+  "text": "The firewall blocks a website we need for work. It started this morning. Regards, Suresh Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Software-7",
+  "requester": "Kavya Silva",
+  "text": "The browser extension stopped working after an update. I already restarted. Call me on 074 555 2891. Regards, Kavya Silva",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Access-11",
+  "requester": "Maya Jayasuriya",
+  "text": "I have a new phone and need MFA reset for my account. It is blocking my work. Regards, Maya Jayasuriya",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Network-14",
+  "requester": "Ruwan Fernando",
+  "text": "My laptop cannot find the office wifi. It is blocking my work. Call me on 077 555 3340. Regards, Ruwan Fernando",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Hardware-13",
+  "requester": "Ruwan Silva",
+  "text": "The projector in the meeting room does not turn on. It is blocking my work. Regards, Ruwan Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-6",
+  "requester": "Arjun Rahman",
+  "text": "Please reset my password for the payroll login. I already restarted. Email me at arjun.rahman@example.com. Regards, Arjun Rahman",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Software-0",
+  "requester": "Arjun Perera",
+  "text": "Excel crashes when I open a large file. This is urgent for month end. Email me at arjun.perera@example.com. Regards, Arjun Perera",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-2",
+  "requester": "Suresh Fernando",
+  "text": "Laptop battery drains within one hour. It is blocking my work. My staff ID is EMP-57576. Regards, Suresh Fernando",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Network-7",
+  "requester": "Kavya Rahman",
+  "text": "File server is unreachable over the VPN. It happened twice this week. Call me on 074 555 6925. Regards, Kavya Rahman",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Software-14",
+  "requester": "Dilani Jayasuriya",
+  "text": "PowerPoint crashes when I open a presentation. This is urgent for month end. Regards, Dilani Jayasuriya",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Software-17",
+  "requester": "Nimal Fernando",
+  "text": "The Windows update failed with an error. I already restarted. My staff ID is EMP-70332. Regards, Nimal Fernando",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-17",
+  "requester": "Maya Rahman",
+  "text": "Video calls lag because the connection is unstable. This is urgent for month end. Regards, Maya Rahman",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-12",
+  "requester": "Arjun Jayasuriya",
+  "text": "Please create an account for a new contractor. It is blocking my work. Call me on 070 555 2746. Regards, Arjun Jayasuriya",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Network-15",
+  "requester": "Farah Jayasuriya",
+  "text": "VPN is connected but internal websites do not open. It is blocking my work. Call me on 076 555 7543. Regards, Farah Jayasuriya",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-16",
+  "requester": "Farah Rahman",
+  "text": "Please unlock my user account. It started this morning. Regards, Farah Rahman",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Hardware-6",
+  "requester": "Ruwan Perera",
+  "text": "The mouse stopped working and needs a replacement. It started this morning. My staff ID is EMP-18392. Regards, Ruwan Perera",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Hardware-12",
+  "requester": "Maya Jayasuriya",
+  "text": "The laptop charger is broken. It is blocking my work. Call me on 075 555 2790. Regards, Maya Jayasuriya",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-5",
+  "requester": "Farah Rahman",
+  "text": "The MFA code is not accepted when I login. It happened twice this week. Regards, Farah Rahman",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Software-10",
+  "requester": "Farah Perera",
+  "text": "Excel shows a licence error when it starts. It is blocking my work. My staff ID is EMP-27146. Regards, Farah Perera",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-12",
+  "requester": "Dilani Jayasuriya",
+  "text": "The office network is down for the whole department. Email me at dilani.jayasuriya@example.com. Regards, Dilani Jayasuriya",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-9",
+  "requester": "Suresh Perera",
+  "text": "My login stopped working after I changed my password. It is blocking my work. Call me on 073 555 6085. Regards, Suresh Perera",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Hardware-10",
+  "requester": "Ruwan Fernando",
+  "text": "The laptop will not turn on even with the charger plugged in. I already restarted. Regards, Ruwan Fernando",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-8",
+  "requester": "Dilani Rahman",
+  "text": "Please remove access for an employee who left. I already restarted. Email me at dilani.rahman@example.com. Regards, Dilani Rahman",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Access-10",
+  "requester": "Nimal Perera",
+  "text": "I need admin permission for the project folder. Other colleagues have the same problem. Email me at nimal.perera@example.com. Regards, Nimal Perera",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Network-13",
+  "requester": "Suresh Fernando",
+  "text": "The router in the branch office keeps restarting. It is blocking my work. My staff ID is EMP-37653. Regards, Suresh Fernando",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Hardware-0",
+  "requester": "Farah Rahman",
+  "text": "My laptop screen is flickering. My staff ID is EMP-23947. Regards, Farah Rahman",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-0",
+  "requester": "Kavya Kumar",
+  "text": "I forgot my password and my account is locked. This is urgent for month end. Email me at kavya.kumar@example.com. Regards, Kavya Kumar",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Network-16",
+  "requester": "Ruwan Perera",
+  "text": "The internet is very slow for everyone today. Call me on 070 555 2796. Regards, Ruwan Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Network-3",
+  "requester": "Dilani Jayasuriya",
+  "text": "The internet connection drops during video calls. This is urgent for month end. Regards, Dilani Jayasuriya",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Network-11",
+  "requester": "Arjun Rahman",
+  "text": "Guest wifi does not give visitors an internet connection. I already restarted. Regards, Arjun Rahman",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Software-12",
+  "requester": "Arjun Rahman",
+  "text": "The CRM application is very slow after the update. Other colleagues have the same problem. Call me on 070 555 7049. Regards, Arjun Rahman",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Software-16",
+  "requester": "Suresh Fernando",
+  "text": "The database application closes with an error message. Other colleagues have the same problem. Email me at suresh.fernando@example.com. Regards, Suresh Fernando",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-7",
+  "requester": "Dilani Rahman",
+  "text": "The laptop fan is loud and the laptop gets very hot. It is blocking my work. Email me at dilani.rahman@example.com. Regards, Dilani Rahman",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Software-1",
+  "requester": "Dilani Rahman",
+  "text": "Outlook freezes after the latest update. I already restarted. My staff ID is EMP-64948. Regards, Dilani Rahman",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-5",
+  "requester": "Dilani Kumar",
+  "text": "No internet through the wall network port at my desk. I already restarted. Email me at dilani.kumar@example.com. Regards, Dilani Kumar",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-17",
+  "requester": "Farah Silva",
+  "text": "The login page says my user name is not valid. It is blocking my work. Email me at farah.silva@example.com. Regards, Farah Silva",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Software-18",
+  "requester": "Dilani Silva",
+  "text": "I need a licence for the design application. I already restarted. My staff ID is EMP-62227. Regards, Dilani Silva",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-16",
+  "requester": "Maya Perera",
+  "text": "The scanner does not feed paper. I already restarted. Regards, Maya Perera",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Hardware-17",
+  "requester": "Ruwan Kumar",
+  "text": "I dropped my laptop and the screen is cracked. I already restarted. Call me on 076 555 8973. Regards, Ruwan Kumar",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-3",
+  "requester": "Maya Perera",
+  "text": "The new team member needs an account and login. It happened twice this week. Email me at maya.perera@example.com. Regards, Maya Perera",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Access-15",
+  "requester": "Ruwan Silva",
+  "text": "I have the wrong permission in the project system. Call me on 077 555 8373. Regards, Ruwan Silva",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Access-4",
+  "requester": "Farah Rahman",
+  "text": "I need permission to view the sales dashboard. It happened twice this week. Regards, Farah Rahman",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Hardware-19",
+  "requester": "Ruwan Rahman",
+  "text": "The desktop computer makes a loud noise and will not turn on. Email me at ruwan.rahman@example.com. Regards, Ruwan Rahman",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Network-8",
+  "requester": "Kavya Perera",
+  "text": "Network drive is slow to open from the branch office. Call me on 073 555 5741. Regards, Kavya Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Hardware-9",
+  "requester": "Ruwan Silva",
+  "text": "My headset microphone is broken. It is blocking my work. Regards, Ruwan Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Network-10",
+  "requester": "Suresh Kumar",
+  "text": "The branch office lost its network connection. This is urgent for month end. Email me at suresh.kumar@example.com. Regards, Suresh Kumar",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Software-6",
+  "requester": "Farah Rahman",
+  "text": "Word freezes when I save a document. It happened twice this week. My staff ID is EMP-97538. Regards, Farah Rahman",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-5",
+  "requester": "Dilani Jayasuriya",
+  "text": "The docking station does not charge my laptop. Other colleagues have the same problem. My staff ID is EMP-98039. Regards, Dilani Jayasuriya",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Software-11",
+  "requester": "Ruwan Rahman",
+  "text": "The accounting application crashes when printing a report. It happened twice this week. Email me at ruwan.rahman@example.com. Regards, Ruwan Rahman",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Software-3",
+  "requester": "Farah Fernando",
+  "text": "The payroll application shows an error when I save a report. This is urgent for month end. Regards, Farah Fernando",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Software-2",
+  "requester": "Dilani Jayasuriya",
+  "text": "Please install the new version of the accounting application. It is blocking my work. Regards, Dilani Jayasuriya",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-1",
+  "requester": "Dilani Silva",
+  "text": "The printer on our floor has a paper jam. This is urgent for month end. Email me at dilani.silva@example.com. Regards, Dilani Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Hardware-4",
+  "requester": "Arjun Silva",
+  "text": "My monitor stays black when I plug in the cable. It is blocking my work. Regards, Arjun Silva",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Network-1",
+  "requester": "Kavya Jayasuriya",
+  "text": "Wifi is very slow on the third floor. It started this morning. Regards, Kavya Jayasuriya",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Hardware-11",
+  "requester": "Maya Fernando",
+  "text": "The monitor cable is damaged and the screen flickers. It started this morning. Email me at maya.fernando@example.com. Regards, Maya Fernando",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Software-15",
+  "requester": "Arjun Silva",
+  "text": "The email application does not start. It is blocking my work. Email me at arjun.silva@example.com. Regards, Arjun Silva",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Hardware-14",
+  "requester": "Kavya Fernando",
+  "text": "The laptop speaker makes no sound. It started this morning. Email me at kavya.fernando@example.com. Regards, Kavya Fernando",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-7",
+  "requester": "Farah Silva",
+  "text": "I get access denied when opening the shared folder. Other colleagues have the same problem. Regards, Farah Silva",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Access-2",
+  "requester": "Dilani Kumar",
+  "text": "My account was locked after too many login attempts. I already restarted. Call me on 070 555 8144. Regards, Dilani Kumar",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Hardware-8",
+  "requester": "Kavya Perera",
+  "text": "The printer prints blank pages and needs new toner. I already restarted. Call me on 075 555 2160. Regards, Kavya Perera",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Access-19",
+  "requester": "Maya Kumar",
+  "text": "I no longer have access to the team mailbox. It is blocking my work. Email me at maya.kumar@example.com. Regards, Maya Kumar",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Access-18",
+  "requester": "Arjun Silva",
+  "text": "Please add me to the marketing group so I can view the files. Other colleagues have the same problem. Email me at arjun.silva@example.com. Regards, Arjun Silva",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Hardware-18",
+  "requester": "Dilani Perera",
+  "text": "The webcam is not working on my laptop. It started this morning. Email me at dilani.perera@example.com. Regards, Dilani Perera",
+  "team": "Hardware"
+ },
+ {
+  "issue_id": "Software-5",
+  "requester": "Suresh Perera",
+  "text": "The application licence has expired and needs renewal. Other colleagues have the same problem. Call me on 073 555 7054. Regards, Suresh Perera",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Network-0",
+  "requester": "Kavya Perera",
+  "text": "The VPN disconnects every ten minutes. It happened twice this week. Call me on 074 555 5012. Regards, Kavya Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-1",
+  "requester": "Maya Kumar",
+  "text": "Please give me access to the finance shared folder. Other colleagues have the same problem. Email me at maya.kumar@example.com. Regards, Maya Kumar",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Software-8",
+  "requester": "Farah Rahman",
+  "text": "I need the PDF editor installed on my laptop. This is urgent for month end. My staff ID is EMP-36685. Regards, Farah Rahman",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Access-13",
+  "requester": "Ruwan Perera",
+  "text": "My password expired and I cannot login. It is blocking my work. Regards, Ruwan Perera",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Network-2",
+  "requester": "Nimal Perera",
+  "text": "I cannot reach the internal website from the office network. This is urgent for month end. Email me at nimal.perera@example.com. Regards, Nimal Perera",
+  "team": "Network"
+ },
+ {
+  "issue_id": "Access-14",
+  "requester": "Ruwan Jayasuriya",
+  "text": "I need access to the HR system. Regards, Ruwan Jayasuriya",
+  "team": "Access"
+ },
+ {
+  "issue_id": "Software-9",
+  "requester": "Ruwan Kumar",
+  "text": "The reporting application shows an error on export. Regards, Ruwan Kumar",
+  "team": "Software"
+ },
+ {
+  "issue_id": "Software-13",
+  "requester": "Arjun Perera",
+  "text": "Please update the browser to the latest version. It is blocking my work. My staff ID is EMP-15229. Regards, Arjun Perera",
+  "team": "Software"
+ }
+]

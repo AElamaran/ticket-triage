@@ -1,0 +1,51 @@
+$schema: https://azuremlschemas.azureedge.net/latest/pipelineJob.schema.json
+type: pipeline
+experiment_name: ticket-triage
+display_name: train-and-register
+inputs:
+  labels: correct # "shuffled" trains a bad model on purpose
+settings:
+  default_compute: azureml:cpu-cluster
+  force_rerun: true
+jobs:
+  prepare:
+    type: command
+    code: ..
+    environment: azureml://registries/azureml/environments/sklearn-1.5/labels/latest
+    command: python -m cloud.steps prepare --labels ${{inputs.labels}} --output ${{outputs.data}}
+    inputs:
+      labels: ${{parent.inputs.labels}}
+    outputs:
+      data: {type: uri_folder}
+  train:
+    type: command
+    code: ..
+    environment: azureml://registries/azureml/environments/sklearn-1.5/labels/latest
+    command: python -m cloud.steps train --data ${{inputs.data}} --output ${{outputs.model}}
+    inputs:
+      data: ${{parent.jobs.prepare.outputs.data}}
+    outputs:
+      model: {type: uri_folder}
+  evaluate:
+    type: command
+    code: ..
+    environment: azureml://registries/azureml/environments/sklearn-1.5/labels/latest
+    command: python -m cloud.steps evaluate --data ${{inputs.data}} --model ${{inputs.model}} --output ${{outputs.metrics}}
+    inputs:
+      data: ${{parent.jobs.prepare.outputs.data}}
+      model: ${{parent.jobs.train.outputs.model}}
+    outputs:
+      metrics: {type: uri_folder}
+  gate:
+    type: command
+    code: ..
+    environment: azureml://registries/azureml/environments/sklearn-1.5/labels/latest
+    command: python -m cloud.steps gate --model ${{inputs.model}} --metrics ${{inputs.metrics}} --output ${{outputs.approved_candidate}}
+    inputs:
+      model: ${{parent.jobs.train.outputs.model}}
+      metrics: ${{parent.jobs.evaluate.outputs.metrics}}
+    outputs:
+      approved_candidate:
+        type: custom_model
+        name: ticket-triage # registered only if the gate step succeeds
+        version: "1" # replaced by run_pipeline.py with the next number
